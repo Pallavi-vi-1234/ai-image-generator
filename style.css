@@ -1,0 +1,193 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(
+        135deg,
+        #141e30,
+        #243b55
+    );
+
+    padding: 20px;
+}
+
+.main-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+
+    width: 100%;
+    max-width: 700px;
+
+    background: rgba(255, 255, 255, 0.1);
+
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    border-radius: 20px;
+
+    padding: 40px 30px;
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+
+    text-align: center;
+}
+
+.headings-container h1 {
+
+    color: #ffffff;
+
+    font-size: 2.5rem;
+
+    margin-bottom: 10px;
+}
+
+.heading {
+
+    color: #00ffb3;
+
+    margin-bottom: 15px;
+
+    font-weight: 500;
+}
+
+.sub-heading {
+
+    color: #dcdcdc;
+
+    margin-bottom: 30px;
+
+    line-height: 1.6;
+}
+
+/* FORM */
+
+.my-form {
+
+    display: flex;
+
+    gap: 12px;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+}
+
+.form-controls {
+
+    padding: 14px 16px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    font-size: 1rem;
+}
+
+.form-input {
+
+    flex: 1;
+
+    min-width: 250px;
+
+    outline: none;
+
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.image-generate-btn {
+
+    background: #00c896;
+
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+
+    font-weight: 500;
+}
+
+.image-generate-btn:hover {
+
+    background: #00a67e;
+
+    transform: translateY(-2px);
+}
+
+/* IMAGE SECTION */
+
+.image-container {
+
+    margin-top: 40px;
+
+    display: none;
+}
+
+#imageContainerText {
+
+    color: white;
+
+    margin-bottom: 20px;
+
+    font-size: 1rem;
+}
+
+.my-generated-image {
+
+    width: 100%;
+
+    border-radius: 15px;
+
+    object-fit: cover;
+
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media screen and (max-width: 768px) {
+
+    .container {
+
+        padding: 25px 20px;
+    }
+
+    .headings-container h1 {
+
+        font-size: 2rem;
+    }
+
+    .my-form {
+
+        flex-direction: column;
+    }
+
+    .image-generate-btn {
+
+        width: 100%;
+    }
+
+    .form-input {
+
+        width: 100%;
+    }
+}
